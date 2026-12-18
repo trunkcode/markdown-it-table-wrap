@@ -1,0 +1,19 @@
+{
+	"name": "markdown-it-table-wrap",
+	"platform": "npm",
+	"description": "markdown-it plugin that wraps tables in a div with a class, so they can be styled and scrolled.",
+	"accent": "#C4B5FD",
+	"author": {
+		"name": "TrunkCode",
+		"url": "https://www.trunkcode.com/"
+	},
+	"homepage": "https://www.npmjs.com/package/markdown-it-table-wrap",
+	"topics": [
+		"markdown",
+		"markdown-it",
+		"markdown-it-plugin",
+		"npm-package",
+		"table"
+	],
+	"license": "MIT"
+}
