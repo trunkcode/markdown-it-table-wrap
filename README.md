@@ -1,10 +1,10 @@
-# markdown-it-table-wrap
+![markdown-it-table-wrap](https://raw.githubusercontent.com/trunkcode/markdown-it-table-wrap/main/.github/assets/banner.png)
+
+markdown-it plugin that wraps tables in a div with a class, so they can be styled and scrolled.
 
 [![NPM version][npm-image]][npm-url]
 [![Downloads][downloads-image]][npm-url]
 [![AppVeyor Build Status][appveyor-image]][appveyor-url]
-
-[markdown-it](https://www.npmjs.com/package/markdown-it) plugin which wraps table into div and add class for custom styling.
 
 ## Install
 
