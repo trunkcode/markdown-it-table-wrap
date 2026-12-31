@@ -1,7 +1,7 @@
 {
   "name": "markdown-it-table-wrap",
   "description": "markdown-it plugin which wraps table into div and add class for custom styling.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "exports": {
     ".": {
       "import": "./dist/esm/index.js",
