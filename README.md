@@ -4,6 +4,8 @@ markdown-it plugin that wraps tables in a div with a class, so they can be style
 
 [![NPM version][npm-image]][npm-url]
 [![Downloads][downloads-image]][npm-url]
+[![CI][ci-image]][ci-url]
+[![jsDelivr hits][jsdelivr-image]][jsdelivr-url]
 
 ## Install
 
@@ -41,3 +43,9 @@ console.log(md.render(testString));
 [npm-image]: https://img.shields.io/npm/v/markdown-it-table-wrap.svg
 [npm-url]: https://www.npmjs.com/package/markdown-it-table-wrap
 [downloads-image]: https://img.shields.io/npm/dm/markdown-it-table-wrap.svg
+
+[ci-url]: https://github.com/trunkcode/markdown-it-table-wrap/actions/workflows/ci.yml
+[ci-image]: https://github.com/trunkcode/markdown-it-table-wrap/actions/workflows/ci.yml/badge.svg
+
+[jsdelivr-image]: https://img.shields.io/jsdelivr/npm/hm/markdown-it-table-wrap
+[jsdelivr-url]: https://www.jsdelivr.com/package/npm/markdown-it-table-wrap

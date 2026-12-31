@@ -1,6 +1,10 @@
 # markdown-it-table-wrap changelog
 
-## 1.0.1 - Dec 31, 2026
+## 1.0.2 - Dec 31, 2026
+
+### Fix
+
+- TypeScript: the plugin type-checks with markdown-it 15, which has its own types, as well as with markdown-it 14 and `@types/markdown-it`.
 
 ### Maintenance
 

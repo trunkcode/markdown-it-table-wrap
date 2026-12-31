@@ -1,7 +1,7 @@
 {
   "name": "markdown-it-table-wrap",
   "description": "markdown-it plugin which wraps table into div and add class for custom styling.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "exports": {
     ".": {
       "import": "./dist/esm/index.js",
@@ -47,13 +47,12 @@
   "runkitExampleFilename": "runkitExample.js",
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@types/markdown-it": "14.2.0",
-    "@types/node": "20.19.43",
+    "@types/node": "26.6.12",
     "eslint": "10.17.0",
-    "markdown-it": "14.3.4",
+    "markdown-it": "15.2.2",
     "tsd": "0.33.0",
     "typescript": "5.9.3",
-    "typescript-eslint": "8.76.0"
+    "typescript-eslint": "8.77.0"
   },
   "engines": {
     "node": ">=18"
