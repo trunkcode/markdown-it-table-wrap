@@ -1,5 +1,6 @@
 'use strict';
 
+const { describe, it } = require('node:test');
 const assert = require('assert');
 const markdownit = require('markdown-it');
 const markdownitTableWrap = require('../dist/cjs/index').default;
